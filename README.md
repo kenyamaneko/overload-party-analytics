@@ -1,25 +1,22 @@
 # overload-party-analytics
 
+## 概要
+
 カードゲーム Overload Party の対戦結果分析を担うジョブ。
 
 ## 技術スタック
 
 | レイヤー | 技術 |
 |---|---|
-| 言語 | Go |
-| 実行基盤 | Cloud Scheduler, Cloud Function |
-| データベース (取得元) | Cloud SQL PostgreSQL |
-| 出力先 | BigQuery |
-| ステージング | Cloud Storage |
-| チェックポイント管理 | Firestore |
+| バッチ | Go |
+| データベース | Cloud SQL PostgreSQL, BigQuery, Firestore |
+| ストレージ | Cloud Storage |
+| インフラ | Cloud Scheduler, Cloud Function, Terraform |
 
-## ドキュメント
+## テストケースカタログ
 
-| ドキュメント | 内容 |
-|---|---|
-| [セットアップ](docs/SETUP.md) | 前提条件・環境変数・デプロイ手順・ローカル開発・トラブルシューティング |
-| [BigQuery スキーマ](docs/schema.md) | テーブル定義・エクスポート元・更新頻度 |
-| [サンプルクエリ集](docs/queries.md) | よく使う分析クエリ |
-| [ADR](https://github.com/kenyamaneko/overload-party-common/tree/main/docs/adr)（commonリポジトリ） | 設計判断の背景・理由・結果 |
-| [システム構成図](https://github.com/kenyamaneko/overload-party-common#システム構成図)（commonリポジトリ） | Overload Party 全体の構成図 |
-| [テストケースカタログ](https://kenyamaneko.github.io/overload-party-analytics/) | テスト名から自動生成した、テスト済みの振る舞い一覧 |
+[テスト名から自動生成した、テスト済みの振る舞いの一覧](https://kenyamaneko.github.io/overload-party-analytics/)
+
+## ライセンス
+
+[MIT License](LICENSE)
