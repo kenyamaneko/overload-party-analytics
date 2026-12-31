@@ -11,7 +11,8 @@
 | バッチ | Go |
 | データベース | Cloud SQL PostgreSQL, BigQuery, Firestore |
 | ストレージ | Cloud Storage |
-| インフラ | Cloud Scheduler, Cloud Function, Terraform |
+| インフラ | Cloud Scheduler, Cloud Function |
+| IaC | Terraform |
 
 ## テストケースカタログ
 
